@@ -7,7 +7,7 @@
 支持 macOS 14 及以上版本。安装 Xcode 26 或更新版本后，在项目根目录执行以下命令。
 
 ```sh
-./build.sh
+bash build.sh
 open .build/local/Stillarc.app
 ```
 
