@@ -1,0 +1,38 @@
+Stillarc
+
+MosaikkCore © 2026 TangSpark
+https://github.com/tangfy97/Mosaikk (2c784733670ce8ed5f179493c3e5547516c4b959)
+Unmodified Swift module. Apache-2.0. See Mosaikk-NOTICE.txt.
+
+Framer by Arthur Soares and contributors
+https://github.com/arthursoares/framer
+Sources/FramerCore/Processing/CubeFileParser.swift and excerpts of ColorExtractor.swift
+MIT. See Framer-MIT.txt.
+
+Fotufilm by DhaliwalX and contributors
+https://github.com/DhaliwalX/fotufilm-engine
+Apache-2.0. Slit.swift extracts the geometry routine from LightLeak.swift.
+
+Demo photos generated with OpenAI.
+
+Fotufilm film profiles © 2026 MUAStudio Inc. — https://fotufilm.com
+Derived 17³ sRGB color tables and profile index in Resources/Stocks are adaptations
+under CC BY-SA 4.0. See FILM-PROFILES.txt, FILM-PROFILES.json and CC-BY-SA-4.0.txt.
+Changes: sampled tone curves, sensitivity mixing, custom grading and grain scaling.
+Based on a3ab610749301786ec2994c9ae36a181e08fb57a. No lens profiles or glyphs used.
+Framer preset settings adapted from PresetStore.swift (MIT)
+596b088c0df4e956ef4c9cc6534cc5b93db5be16.
+
+FilmGeometry.swift excerpts FotufilmCore/PrintFrame.swift, lines 163–680,
+MUAStudio Inc. Apache-2.0. Edges.json selects, regroups and re-encodes the
+edge-printing fields from the 49 Fotufilm profiles listed above and retains
+their source links. © 2026 MUAStudio Inc., https://fotufilm.com, CC BY-SA 4.0.
+ExifData.swift from Framer, Sources/FramerCore/Models (MIT). The application
+suppresses unavailable date tokens and extends the template fields.
+
+Brand library – AfterFrame by Yi Wang (MIT for the project)
+https://github.com/YIWANG3/AfterFrame/tree/094674d749426824895b2df8604de9f02cd375bd/apps/desktop/frame-logos
+The registry is copied from logos.json. SVG marks are rasterized for offline use.
+Marks remain the property of their respective owners and are provided for
+identifying camera equipment in personal photo watermarks. No affiliation or
+endorsement is implied. See AfterFrame-TRADEMARKS.md for the original sources.
