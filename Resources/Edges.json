@@ -1,0 +1,3125 @@
+{
+  "acros100": {
+    "marks": [],
+    "notch": null
+  },
+  "aerochrome1443": {
+    "marks": [],
+    "notch": null
+  },
+  "aerocolor2460": {
+    "marks": [],
+    "notch": null
+  },
+  "agfachrome100": {
+    "marks": [
+      {
+        "density": [
+          0.0,
+          0.42,
+          2.4
+        ],
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "AGFA RSX II 100",
+            "widthMM": 11.78,
+            "xMM": 2,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          }
+        ],
+        "sources": [
+          "https://www.labeauratoire.com/film/agfachromeRSX100/index.html"
+        ]
+      },
+      {
+        "density": [
+          0.0,
+          0.42,
+          2.4
+        ],
+        "formatID": "120",
+        "frameMM": 64.5,
+        "marks": [
+          {
+            "face": "typewriter",
+            "heightMM": 1.05,
+            "text": "RSX II 100",
+            "widthMM": 11.1,
+            "xMM": 39.1,
+            "yMM": 0.4
+          },
+          {
+            "face": "typewriter",
+            "heightMM": 1.05,
+            "repeatMM": 38.1,
+            "text": "AGFA",
+            "widthMM": 3.7,
+            "xMM": 20.15,
+            "yMM": 59.55
+          },
+          {
+            "counts": true,
+            "face": "typewriter",
+            "heightMM": 1.05,
+            "repeatMM": 38.1,
+            "text": "41",
+            "widthMM": 1.76,
+            "xMM": 1.9,
+            "yMM": 59.55
+          },
+          {
+            "heightMM": 0.7,
+            "text": "➤",
+            "widthMM": 1.75,
+            "xMM": 26,
+            "yMM": 0.57
+          },
+          {
+            "counts": true,
+            "face": "typewriter",
+            "heightMM": 1.05,
+            "text": "1",
+            "widthMM": 0.85,
+            "xMM": 28.6,
+            "yMM": 0.4
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/dropletcafe/12530501843/",
+          "https://www.flickr.com/photos/natalieb/8652958651/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "agfachrome200": {
+    "marks": [
+      {
+        "density": [
+          0.0,
+          0.42,
+          2.4
+        ],
+        "formatID": "120",
+        "frameMM": 64.5,
+        "marks": [
+          {
+            "face": "typewriter",
+            "heightMM": 1.05,
+            "text": "RSX II 200",
+            "widthMM": 11.1,
+            "xMM": 39.1,
+            "yMM": 0.4
+          },
+          {
+            "face": "typewriter",
+            "heightMM": 1.05,
+            "repeatMM": 38.1,
+            "text": "AGFA",
+            "widthMM": 3.7,
+            "xMM": 20.15,
+            "yMM": 59.55
+          },
+          {
+            "counts": true,
+            "face": "typewriter",
+            "heightMM": 1.05,
+            "repeatMM": 38.1,
+            "text": "41",
+            "widthMM": 1.76,
+            "xMM": 1.9,
+            "yMM": 59.55
+          },
+          {
+            "heightMM": 0.7,
+            "text": "➤",
+            "widthMM": 1.75,
+            "xMM": 26,
+            "yMM": 0.57
+          },
+          {
+            "counts": true,
+            "face": "typewriter",
+            "heightMM": 1.05,
+            "text": "1",
+            "widthMM": 0.85,
+            "xMM": 28.6,
+            "yMM": 0.4
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/duncanholley/15381706864/",
+          "https://www.flickr.com/photos/rugbymadgirl/22220103695/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "agfachrome50": {
+    "marks": [],
+    "notch": null
+  },
+  "astia100f": {
+    "marks": [
+      {
+        "density": [
+          0.0,
+          0.42,
+          2.4
+        ],
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "FUJI RAP100F",
+            "widthMM": 10.39,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/ca/files/2020-04/9cdee030ab7fc76bbcfddbcd38650038/ProfessionalFilmDataGuide.pdf",
+          "https://125px.com/docs/film/fuji/astia_100f_datasheet.pdf"
+        ]
+      },
+      {
+        "density": [
+          0.0,
+          0.42,
+          2.4
+        ],
+        "formatID": "120",
+        "frameMM": 40.64,
+        "marks": [
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "repeatMM": 81.28,
+            "text": "FUJI",
+            "widthMM": 3.66,
+            "xMM": 52.29,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "RAP100F",
+            "widthMM": 6.82,
+            "xMM": 26.95,
+            "yMM": 59.3
+          },
+          {
+            "counts": true,
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "1",
+            "widthMM": 1.0,
+            "xMM": 19.54,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "◄",
+            "widthMM": 2.3,
+            "xMM": 22,
+            "yMM": 59.3
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/ca/files/2020-04/9cdee030ab7fc76bbcfddbcd38650038/ProfessionalFilmDataGuide.pdf",
+          "https://125px.com/docs/film/fuji/astia_100f_datasheet.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "c200": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 39,
+          "part2": 1,
+          "source": "https://asset.fujifilm.com/master/emea/files/2020-10/98c3d5087c253f51c132a5d46059f131/films_c200_datasheet_01.pdf"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "200",
+            "widthMM": 2.52,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "FUJI",
+            "widthMM": 3.11,
+            "xMM": 17,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "CA24",
+            "widthMM": 3.73,
+            "xMM": 24,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/master/emea/files/2020-10/98c3d5087c253f51c132a5d46059f131/films_c200_datasheet_01.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "cinestill400d": {
+    "marks": [],
+    "notch": null
+  },
+  "cinestill800t": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "EJ",
+            "widthMM": 1.03,
+            "xMM": 1,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://fstoppers.com/film/how-get-real-sprocket-holes-your-images-556406"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "delta3200": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 108,
+          "part2": 10,
+          "source": "https://mips.di.unimi.it/photofire/archive/additional_material/IIIA_DX_Codes_for_135-size_film_2009.pdf"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "ILFORD",
+            "widthMM": 5.41,
+            "xMM": 2,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "DELTA 3200 PROFESSIONAL",
+            "widthMM": 20.52,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/ctait/6975514467/",
+          "https://www.flickr.com/photos/hwtstudio/4019514308/"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 40.64,
+        "marks": [
+          {
+            "face": "futura",
+            "heightMM": 1.15,
+            "repeatMM": 67.73,
+            "text": "ILFORD DELTA 3200 PRO",
+            "widthMM": 16.1,
+            "xMM": 9.2,
+            "yMM": 0.45
+          },
+          {
+            "counts": true,
+            "face": "futura",
+            "heightMM": 1.1,
+            "text": "1",
+            "widthMM": 0.85,
+            "xMM": 27.95,
+            "yMM": 59.5
+          },
+          {
+            "heightMM": 0.9,
+            "text": "◄",
+            "widthMM": 2.6,
+            "xMM": 30,
+            "yMM": 59.6
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/yospyn/3663961358/",
+          "https://www.flickr.com/photos/dagr/208932973/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "doublex5222": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 0.75,
+            "text": "EASTMAN",
+            "widthMM": 4.68,
+            "xMM": 1,
+            "yMM": 0.55
+          },
+          {
+            "face": "medium",
+            "heightMM": 0.75,
+            "text": "5222",
+            "widthMM": 2.22,
+            "xMM": 17,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/products-brochures/Film/post-production-35mm-keykode-diagram.pdf"
+        ]
+      },
+      {
+        "formatID": "super35",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "5222",
+            "widthMM": 2.24,
+            "xMM": 1,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/products-brochures/Film/post-production-35mm-keykode-diagram.pdf"
+        ]
+      },
+      {
+        "formatID": "16mm",
+        "marks": [
+          {
+            "heightMM": 0.8,
+            "text": "KE",
+            "widthMM": 1.35,
+            "xMM": 1.3,
+            "yMM": 14.2
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/products-brochures/Film/post-production-16mm-keykode-diagram.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "ektachromee100": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "KODAK",
+            "widthMM": 5.52,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "E100",
+            "widthMM": 3.45,
+            "xMM": 18.15,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://www.kodakprofessional.com/photographers/film/color/kodak-professional-ektachrome-film-e100/531",
+          "https://www.flickr.com/photos/der_seb/52772215709/"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 62.8,
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "spaced": true,
+            "text": "KODAK",
+            "widthMM": 7.2,
+            "xMM": 36.9,
+            "yMM": 59.4
+          },
+          {
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "E100",
+            "widthMM": 3.97,
+            "xMM": 45.74,
+            "yMM": 59.4
+          },
+          {
+            "counts": true,
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "41",
+            "widthMM": 2.45,
+            "xMM": 17.9,
+            "yMM": 59.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 30.3,
+            "yMM": 0.45
+          },
+          {
+            "counts": true,
+            "face": "bold",
+            "heightMM": 1.2,
+            "text": "1",
+            "widthMM": 1.2,
+            "xMM": 33.6,
+            "yMM": 0.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 60.0,
+            "yMM": 0.45
+          }
+        ],
+        "sources": [
+          "https://www.kodakprofessional.com/photographers/film/color/kodak-professional-ektachrome-film-e100/531",
+          "https://www.flickr.com/photos/jakerollo/54558908667/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "ektar100": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "KODAK",
+            "widthMM": 5.52,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "EKTAR 100",
+            "widthMM": 7.93,
+            "xMM": 18.15,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://www.kodakprofessional.com/photographers/film/color/kodak-professional-ektar-100-film/530",
+          "https://filmcolors.org/wp-content/uploads/2025/11/2003KodakProfessionalCatalog_L9.pdf"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 62.8,
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "spaced": true,
+            "text": "KODAK",
+            "widthMM": 7.1,
+            "xMM": 30.2,
+            "yMM": 59.4
+          },
+          {
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "EKTAR 100",
+            "widthMM": 9.18,
+            "xMM": 38.85,
+            "yMM": 59.4
+          },
+          {
+            "counts": true,
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "41",
+            "widthMM": 2.45,
+            "xMM": 17.9,
+            "yMM": 59.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 30.3,
+            "yMM": 0.45
+          },
+          {
+            "counts": true,
+            "face": "bold",
+            "heightMM": 1.2,
+            "text": "1",
+            "widthMM": 1.2,
+            "xMM": 33.6,
+            "yMM": 0.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 60.0,
+            "yMM": 0.45
+          }
+        ],
+        "sources": [
+          "https://www.kodakprofessional.com/photographers/film/color/kodak-professional-ektar-100-film/530",
+          "https://filmcolors.org/wp-content/uploads/2025/11/2003KodakProfessionalCatalog_L9.pdf",
+          "https://www.flickr.com/photos/tsiklonaut/24238476190/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "eterna500": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "FN73",
+            "widthMM": 2.36,
+            "xMM": 1,
+            "yMM": 0.55
+          },
+          {
+            "heightMM": 0.75,
+            "text": "FUJI 500",
+            "widthMM": 4.0,
+            "xMM": 17,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.theodoropoulos.info/attachments/076_fujifilm_motion_picture_film_manual.pdf",
+          "https://evertz.com/resources/FilmID.pdf"
+        ]
+      },
+      {
+        "formatID": "super35",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "FN73",
+            "widthMM": 2.36,
+            "xMM": 1,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.theodoropoulos.info/attachments/076_fujifilm_motion_picture_film_manual.pdf",
+          "https://evertz.com/resources/FilmID.pdf"
+        ]
+      },
+      {
+        "formatID": "16mm",
+        "marks": [
+          {
+            "heightMM": 0.8,
+            "text": "FN73",
+            "widthMM": 2.52,
+            "xMM": 1.3,
+            "yMM": 14.2
+          }
+        ],
+        "sources": [
+          "https://www.theodoropoulos.info/attachments/076_fujifilm_motion_picture_film_manual.pdf",
+          "https://evertz.com/resources/FilmID.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "eternavivid500": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "FN47",
+            "widthMM": 2.43,
+            "xMM": 1,
+            "yMM": 0.55
+          },
+          {
+            "heightMM": 0.75,
+            "text": "FUJI V500",
+            "widthMM": 4.68,
+            "xMM": 17,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://bioskoplab.wordpress.com/wp-content/uploads/2011/10/fujifilm_motion_picture_film_manual.pdf",
+          "https://evertz.com/resources/FilmID.pdf"
+        ]
+      },
+      {
+        "formatID": "super35",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "FN47",
+            "widthMM": 2.43,
+            "xMM": 1,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://bioskoplab.wordpress.com/wp-content/uploads/2011/10/fujifilm_motion_picture_film_manual.pdf",
+          "https://evertz.com/resources/FilmID.pdf"
+        ]
+      },
+      {
+        "formatID": "16mm",
+        "marks": [
+          {
+            "heightMM": 0.8,
+            "text": "FN47",
+            "widthMM": 2.59,
+            "xMM": 1.3,
+            "yMM": 14.2
+          }
+        ],
+        "sources": [
+          "https://bioskoplab.wordpress.com/wp-content/uploads/2011/10/fujifilm_motion_picture_film_manual.pdf",
+          "https://evertz.com/resources/FilmID.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "f64d": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "FN22",
+            "widthMM": 2.42,
+            "xMM": 1,
+            "yMM": 0.55
+          },
+          {
+            "heightMM": 0.75,
+            "text": "FUJI F-64D",
+            "widthMM": 5.13,
+            "xMM": 17,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.theodoropoulos.info/attachments/076_fujifilm_motion_picture_film_manual.pdf",
+          "https://cinematography.net/Files-2/F-64D_product_information.pdf"
+        ]
+      },
+      {
+        "formatID": "super35",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "FN22",
+            "widthMM": 2.42,
+            "xMM": 1,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.theodoropoulos.info/attachments/076_fujifilm_motion_picture_film_manual.pdf"
+        ]
+      },
+      {
+        "formatID": "16mm",
+        "marks": [
+          {
+            "heightMM": 0.8,
+            "text": "FN22",
+            "widthMM": 2.59,
+            "xMM": 1.3,
+            "yMM": 14.2
+          }
+        ],
+        "sources": [
+          "https://www.theodoropoulos.info/attachments/076_fujifilm_motion_picture_film_manual.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "fp4plus125": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 109,
+          "part2": 12,
+          "source": "https://mips.di.unimi.it/photofire/archive/additional_material/IIIA_DX_Codes_for_135-size_film_2009.pdf"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "ILFORD FP4 PLUS",
+            "widthMM": 13.08,
+            "xMM": 2,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/placid_casual/39192838471/",
+          "https://www.flickr.com/photos/tillstrmann/15760578435/"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 40.64,
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "repeatMM": 67.73,
+            "text": "ILFORD FP4 PLUS",
+            "widthMM": 17.1,
+            "xMM": 9.2,
+            "yMM": 0.45
+          },
+          {
+            "counts": true,
+            "face": "medium",
+            "heightMM": 1.1,
+            "text": "1",
+            "widthMM": 0.85,
+            "xMM": 27.95,
+            "yMM": 59.5
+          },
+          {
+            "heightMM": 0.9,
+            "text": "◄",
+            "widthMM": 2.8,
+            "xMM": 30,
+            "yMM": 59.6
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/jimhair/26524293373/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "fuji200": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.08,
+            "text": "FUJI",
+            "widthMM": 3.03,
+            "xMM": 15.53,
+            "yMM": 33.42
+          },
+          {
+            "heightMM": 1.08,
+            "text": "2",
+            "widthMM": 0.7,
+            "xMM": 19.65,
+            "yMM": 33.42
+          },
+          {
+            "heightMM": 1.08,
+            "text": "0",
+            "widthMM": 0.7,
+            "xMM": 20.57,
+            "yMM": 33.42
+          },
+          {
+            "heightMM": 1.08,
+            "text": "0",
+            "widthMM": 0.7,
+            "xMM": 21.49,
+            "yMM": 33.42
+          },
+          {
+            "heightMM": 1.08,
+            "text": "1",
+            "widthMM": 0.7,
+            "xMM": 8.4,
+            "yMM": 33.42
+          },
+          {
+            "heightMM": 1.27,
+            "text": "1",
+            "widthMM": 0.85,
+            "xMM": 8.1,
+            "yMM": 0.3
+          },
+          {
+            "heightMM": 0.9,
+            "text": "1A",
+            "widthMM": 1.46,
+            "xMM": 25.99,
+            "yMM": 0.85
+          },
+          {
+            "heightMM": 0.42,
+            "text": "→",
+            "widthMM": 3.75,
+            "xMM": 23.6,
+            "yMM": 0.2
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/master/americas/files/2022-02/112b0a02e409bdf6b5429648695770a4/fujifilm-200-speed-film_data-sheet.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "fuji400": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 95,
+          "part2": 7,
+          "source": "https://github.com/Merinorus/Open-source-film-database"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.08,
+            "text": "FUJI",
+            "widthMM": 3.03,
+            "xMM": 15.53,
+            "yMM": 33.42
+          },
+          {
+            "heightMM": 1.08,
+            "text": "4",
+            "widthMM": 0.7,
+            "xMM": 19.65,
+            "yMM": 33.42
+          },
+          {
+            "heightMM": 1.08,
+            "text": "0",
+            "widthMM": 0.7,
+            "xMM": 20.57,
+            "yMM": 33.42
+          },
+          {
+            "heightMM": 1.08,
+            "text": "0",
+            "widthMM": 0.7,
+            "xMM": 21.49,
+            "yMM": 33.42
+          },
+          {
+            "heightMM": 1.08,
+            "text": "1",
+            "widthMM": 0.7,
+            "xMM": 8.4,
+            "yMM": 33.42
+          },
+          {
+            "heightMM": 1.27,
+            "text": "1",
+            "widthMM": 0.85,
+            "xMM": 8.1,
+            "yMM": 0.3
+          },
+          {
+            "heightMM": 0.9,
+            "text": "1A",
+            "widthMM": 1.46,
+            "xMM": 25.99,
+            "yMM": 0.85
+          },
+          {
+            "heightMM": 0.42,
+            "text": "→",
+            "widthMM": 3.75,
+            "xMM": 23.6,
+            "yMM": 0.2
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/jp/files/2024-04/a97a9256fa03c083a1c735495be1bd60/datasheet_fujifilm400_01.pdf",
+          "https://www.35mmc.com/11/07/2023/fujifilm-400-made-in-the-usa-vs-kodak-ultramax-400-the-same-or-different/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "gold200": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 96,
+          "part2": 12,
+          "source": "https://mips.di.unimi.it/photofire/archive/additional_material/IIIA_DX_Codes_for_135-size_film_2009.pdf"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "KODAK",
+            "widthMM": 6.63,
+            "xMM": 17.54,
+            "yMM": 33.31
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "GB 200-7",
+            "widthMM": 7.48,
+            "xMM": 25.39,
+            "yMM": 33.31
+          },
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "1",
+            "widthMM": 1.16,
+            "xMM": 9.95,
+            "yMM": 33.31
+          },
+          {
+            "face": "bold",
+            "heightMM": 1.35,
+            "text": "1",
+            "widthMM": 1.32,
+            "xMM": 9.53,
+            "yMM": 0.3
+          },
+          {
+            "face": "bold",
+            "heightMM": 0.88,
+            "text": "1A",
+            "widthMM": 2.2,
+            "xMM": 27.15,
+            "yMM": 0.85
+          },
+          {
+            "heightMM": 0.42,
+            "text": "→",
+            "widthMM": 3.75,
+            "xMM": 25.5,
+            "yMM": 0.2
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/8639818@N02/54931566536/",
+          "https://www.flickr.com/photos/martinssonmartin/49005947743/"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 62.8,
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "spaced": true,
+            "text": "KODAK",
+            "widthMM": 7.1,
+            "xMM": 37.1,
+            "yMM": 59.4
+          },
+          {
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "200",
+            "widthMM": 2.83,
+            "xMM": 47.45,
+            "yMM": 59.4
+          },
+          {
+            "counts": true,
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "41",
+            "widthMM": 2.45,
+            "xMM": 17.9,
+            "yMM": 59.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 30.3,
+            "yMM": 0.45
+          },
+          {
+            "counts": true,
+            "face": "bold",
+            "heightMM": 1.2,
+            "text": "1",
+            "widthMM": 1.2,
+            "xMM": 33.6,
+            "yMM": 0.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 60.0,
+            "yMM": 0.45
+          }
+        ],
+        "sources": [
+          "https://www.kodakprofessional.com/photographers/film/color/kodak-professional-gold-film-120-format/514",
+          "https://www.flickr.com/photos/der_seb/55474615731/",
+          "https://www.flickr.com/photos/199429216@N05/54586162453/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "hp5plus400": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 109,
+          "part2": 9,
+          "source": "https://mips.di.unimi.it/photofire/archive/additional_material/IIIA_DX_Codes_for_135-size_film_2009.pdf"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "ILFORD HP5 PLUS",
+            "widthMM": 13.27,
+            "xMM": 2,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          }
+        ],
+        "sources": [
+          "https://www.ilfordphoto.com/common-film-processing-problems/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "infraredcolor": {
+    "marks": [],
+    "notch": null
+  },
+  "instaxmini": {
+    "marks": [],
+    "notch": null
+  },
+  "instaxwide": {
+    "marks": [],
+    "notch": null
+  },
+  "kodachrome200": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "KODAK",
+            "widthMM": 5.52,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "5001",
+            "widthMM": 3.13,
+            "xMM": 18.15,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "KL 200",
+            "widthMM": 4.89,
+            "xMM": 26,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://www.dagiebrundert.de/alle%20Bilder/Kodachromemagicbath.pdf",
+          "https://havecamerawilltravel.com/kodak-film-edgeprint-codes/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "kodachrome25": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "KODAK",
+            "widthMM": 5.52,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "5073",
+            "widthMM": 3.41,
+            "xMM": 18.15,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "KM 25",
+            "widthMM": 4.51,
+            "xMM": 26,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://www.dagiebrundert.de/alle%20Bilder/Kodachromemagicbath.pdf",
+          "https://havecamerawilltravel.com/kodak-film-edgeprint-codes/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "kodachrome64": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "KODAK",
+            "widthMM": 5.52,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "5032",
+            "widthMM": 3.4,
+            "xMM": 18.15,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "KR 64",
+            "widthMM": 4.22,
+            "xMM": 26,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/michaelraso/4281172153/",
+          "https://petapixel.com/2012/07/17/shooting-kodachrome-film-in-2012/",
+          "https://www.dagiebrundert.de/alle%20Bilder/Kodachromemagicbath.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "kodacolor100": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 91,
+          "part2": 1,
+          "source": "https://github.com/Merinorus/Open-source-film-database"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "KODAK",
+            "widthMM": 6.63,
+            "xMM": 17.54,
+            "yMM": 33.31
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "100-8",
+            "widthMM": 4.55,
+            "xMM": 25.39,
+            "yMM": 33.31
+          },
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "1",
+            "widthMM": 1.16,
+            "xMM": 9.95,
+            "yMM": 33.31
+          },
+          {
+            "face": "bold",
+            "heightMM": 1.35,
+            "text": "1",
+            "widthMM": 1.32,
+            "xMM": 9.53,
+            "yMM": 0.3
+          },
+          {
+            "face": "bold",
+            "heightMM": 0.88,
+            "text": "1A",
+            "widthMM": 2.2,
+            "xMM": 27.15,
+            "yMM": 0.85
+          },
+          {
+            "heightMM": 0.42,
+            "text": "→",
+            "widthMM": 3.75,
+            "xMM": 25.5,
+            "yMM": 0.2
+          }
+        ],
+        "sources": [
+          "https://www.analog.cafe/r/kodak-kodacolor-100-film-review-z3ia",
+          "https://www.cameraclara.com/p/kodak-kodacolor-100-and-200-review"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "lomochromemetropolis": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "LOMO♥",
+            "widthMM": 5.01,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "METROPOLIS",
+            "widthMM": 9.83,
+            "xMM": 19.51,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "LOMO♥",
+            "widthMM": 5.01,
+            "xMM": 12,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 17.31,
+            "yMM": 0.2
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "METROPOLIS",
+            "widthMM": 9.83,
+            "xMM": 19.51,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 17.31,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/jacklandau/55472324852/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "lomochromepurple": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "LOMO♥",
+            "widthMM": 5.01,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "PURPLE",
+            "widthMM": 6.06,
+            "xMM": 19.51,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "LOMO♥",
+            "widthMM": 5.01,
+            "xMM": 12,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 17.31,
+            "yMM": 0.2
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "PURPLE",
+            "widthMM": 6.06,
+            "xMM": 19.51,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 17.31,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/jacklandau/54754461906/",
+          "https://www.flickr.com/photos/46749547@N04/54489369903/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "lomochrometurquoise": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "LOMO♥",
+            "widthMM": 5.01,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "TURQUOISE",
+            "widthMM": 8.34,
+            "xMM": 19.51,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "LOMO♥",
+            "widthMM": 5.01,
+            "xMM": 12,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 17.31,
+            "yMM": 0.2
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "TURQUOISE",
+            "widthMM": 8.34,
+            "xMM": 19.51,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 17.31,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/46749547@N04/55154813168/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "lomocolor100": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "100-2",
+            "widthMM": 3.98,
+            "xMM": 2,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          }
+        ],
+        "sources": [
+          "https://www.lomography.com/films/871910961-lomography-color-negative-35-mm-iso-100/photos/21368669",
+          "https://www.flickr.com/photos/sneddonphotography/8507415493/"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 40.64,
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.2,
+            "text": "LOMO♥",
+            "widthMM": 4.4,
+            "xMM": 20.8,
+            "yMM": 59.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.2,
+            "text": "CN 100",
+            "widthMM": 4.05,
+            "xMM": 34.35,
+            "yMM": 59.4
+          },
+          {
+            "counts": true,
+            "face": "medium",
+            "heightMM": 1.2,
+            "text": "1",
+            "widthMM": 0.75,
+            "xMM": 27.55,
+            "yMM": 59.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "◄",
+            "widthMM": 2.15,
+            "xMM": 30,
+            "yMM": 59.45
+          }
+        ],
+        "sources": [
+          "https://www.holgaphotography.com/lomography-color-negative-iso-100-120-film/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "phoenix200": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 105,
+          "part2": 1,
+          "source": "https://github.com/Merinorus/Open-source-film-database"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "HARMAN PHOENIX 200",
+            "widthMM": 16.78,
+            "xMM": 2,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/lempinet/54005564580/"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 40.64,
+        "marks": [
+          {
+            "face": "light",
+            "heightMM": 1.15,
+            "repeatMM": 67.73,
+            "text": "HARMAN PHOENIX 200",
+            "widthMM": 16.8,
+            "xMM": 9.2,
+            "yMM": 0.45
+          },
+          {
+            "counts": true,
+            "face": "medium",
+            "heightMM": 1.0,
+            "text": "1",
+            "widthMM": 0.9,
+            "xMM": 28.9,
+            "yMM": 59.6
+          },
+          {
+            "heightMM": 1.0,
+            "text": "◄",
+            "widthMM": 2.9,
+            "xMM": 30,
+            "yMM": 59.6
+          }
+        ],
+        "sources": [
+          "https://www.flickr.com/photos/alexschubert/54096650156/",
+          "https://www.flickr.com/photos/alexschubert/54095782492/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "portra400": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 95,
+          "part2": 13,
+          "source": "https://github.com/Merinorus/Open-source-film-database"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "geometric",
+            "heightMM": 1.12,
+            "text": "KODAK PORTRA 400",
+            "widthMM": 16.71,
+            "xMM": 12.98,
+            "yMM": 33.42
+          },
+          {
+            "face": "geometric",
+            "heightMM": 1.12,
+            "text": "1",
+            "widthMM": 0.81,
+            "xMM": 6.22,
+            "yMM": 33.42
+          },
+          {
+            "face": "geometric",
+            "heightMM": 1.35,
+            "text": "1",
+            "widthMM": 1.0,
+            "xMM": 6.0,
+            "yMM": 0.3
+          },
+          {
+            "face": "geometric",
+            "heightMM": 0.88,
+            "text": "1A",
+            "widthMM": 1.6,
+            "xMM": 23.9,
+            "yMM": 0.85
+          },
+          {
+            "heightMM": 0.42,
+            "text": "→",
+            "widthMM": 3.75,
+            "xMM": 21.65,
+            "yMM": 0.2
+          }
+        ],
+        "sources": [
+          "https://www.kodakprofessional.com/photographers/film/color/kodak-professional-portra-400-film/516",
+          "https://filmcolors.org/wp-content/uploads/2025/11/2003KodakProfessionalCatalog_L9.pdf"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 62.8,
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "spaced": true,
+            "text": "KODAK",
+            "widthMM": 6.5,
+            "xMM": 29.4,
+            "yMM": 59.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "PORTRA 400",
+            "widthMM": 10.6,
+            "xMM": 37.35,
+            "yMM": 59.4
+          },
+          {
+            "counts": true,
+            "face": "medium",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "41",
+            "widthMM": 2.45,
+            "xMM": 17.9,
+            "yMM": 59.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 30.3,
+            "yMM": 0.45
+          },
+          {
+            "counts": true,
+            "face": "medium",
+            "heightMM": 1.2,
+            "text": "1",
+            "widthMM": 1.2,
+            "xMM": 33.6,
+            "yMM": 0.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 60.0,
+            "yMM": 0.45
+          }
+        ],
+        "sources": [
+          "https://www.kodakprofessional.com/photographers/film/color/kodak-professional-portra-400-film/516",
+          "https://filmcolors.org/wp-content/uploads/2025/11/2003KodakProfessionalCatalog_L9.pdf",
+          "https://www.flickr.com/photos/techrolla/50637192353/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "pro160ns": {
+    "marks": [
+      {
+        "formatID": "120",
+        "frameMM": 40.64,
+        "marks": [
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "repeatMM": 81.28,
+            "text": "FUJI",
+            "widthMM": 3.66,
+            "xMM": 52.29,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "PN160NS",
+            "widthMM": 6.82,
+            "xMM": 26.95,
+            "yMM": 59.3
+          },
+          {
+            "counts": true,
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "1",
+            "widthMM": 1.0,
+            "xMM": 19.54,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "◄",
+            "widthMM": 2.3,
+            "xMM": 22,
+            "yMM": 59.3
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/jp/files/2024-04/6b75b1c1cb4253623fb2cd7a56ff7443/datasheet_pro160ns_01.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "pro400h": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 36,
+          "part2": 8,
+          "source": "https://asset.fujifilm.com/www/za/files/2019-09/d68b00b13f1b6234629342317be9cf2b/films_pro-400h_datasheet_01.pdf"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "PRO400H",
+            "widthMM": 6.72,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "FUJI",
+            "widthMM": 3.11,
+            "xMM": 24,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/za/files/2019-09/d68b00b13f1b6234629342317be9cf2b/films_pro-400h_datasheet_01.pdf"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 40.64,
+        "marks": [
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "repeatMM": 81.28,
+            "text": "FUJI",
+            "widthMM": 3.66,
+            "xMM": 52.29,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "PRO400H",
+            "widthMM": 6.82,
+            "xMM": 26.95,
+            "yMM": 59.3
+          },
+          {
+            "counts": true,
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "1",
+            "widthMM": 1.0,
+            "xMM": 19.54,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "◄",
+            "widthMM": 2.3,
+            "xMM": 22,
+            "yMM": 59.3
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/za/files/2019-09/d68b00b13f1b6234629342317be9cf2b/films_pro-400h_datasheet_01.pdf",
+          "https://www.flickr.com/photos/pahness/9143372385/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "provia100f": {
+    "marks": [
+      {
+        "density": [
+          0.0,
+          0.42,
+          2.4
+        ],
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "FUJI RDPIII",
+            "widthMM": 8.15,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/za/files/2019-09/4ca5dfc19ecbea6b26c635b5079d6ff3/films_provia-100f_datasheet_01.pdf"
+        ]
+      },
+      {
+        "density": [
+          0.0,
+          0.42,
+          2.4
+        ],
+        "formatID": "120",
+        "frameMM": 40.64,
+        "marks": [
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "repeatMM": 81.28,
+            "text": "FUJI",
+            "widthMM": 3.66,
+            "xMM": 52.29,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "RDPⅢ",
+            "widthMM": 4.09,
+            "xMM": 26.95,
+            "yMM": 59.3
+          },
+          {
+            "counts": true,
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "1",
+            "widthMM": 1.0,
+            "xMM": 19.54,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "◄",
+            "widthMM": 2.3,
+            "xMM": 22,
+            "yMM": 59.3
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/za/files/2019-09/4ca5dfc19ecbea6b26c635b5079d6ff3/films_provia-100f_datasheet_01.pdf",
+          "https://www.flickr.com/photos/alistairrobinson/3584365609/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "reala100": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 36,
+          "part2": 7,
+          "source": "https://mips.di.unimi.it/photofire/archive/additional_material/IIIA_DX_Codes_for_135-size_film_2009.pdf"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "REALA",
+            "widthMM": 5.11,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "FUJI",
+            "widthMM": 3.11,
+            "xMM": 18,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/ca/files/2020-04/9cdee030ab7fc76bbcfddbcd38650038/ProfessionalFilmDataGuide.pdf"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 40.64,
+        "marks": [
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "repeatMM": 81.28,
+            "text": "FUJI",
+            "widthMM": 3.66,
+            "xMM": 52.29,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "REALA",
+            "widthMM": 4.81,
+            "xMM": 26.95,
+            "yMM": 59.3
+          },
+          {
+            "counts": true,
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "1",
+            "widthMM": 1.0,
+            "xMM": 19.54,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "◄",
+            "widthMM": 2.3,
+            "xMM": 22,
+            "yMM": 59.3
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/ca/files/2020-04/9cdee030ab7fc76bbcfddbcd38650038/ProfessionalFilmDataGuide.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "reala500d": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "FN92",
+            "widthMM": 2.36,
+            "xMM": 1,
+            "yMM": 0.55
+          },
+          {
+            "heightMM": 0.75,
+            "text": "FUJI 500D",
+            "widthMM": 4.73,
+            "xMM": 17,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.theodoropoulos.info/attachments/076_fujifilm_motion_picture_film_manual.pdf",
+          "https://cinematography.net/Files-2/REALA500D_product_info.pdf"
+        ]
+      },
+      {
+        "formatID": "super35",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "FN92",
+            "widthMM": 2.36,
+            "xMM": 1,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.theodoropoulos.info/attachments/076_fujifilm_motion_picture_film_manual.pdf"
+        ]
+      },
+      {
+        "formatID": "16mm",
+        "marks": [
+          {
+            "heightMM": 0.8,
+            "text": "FN92",
+            "widthMM": 2.52,
+            "xMM": 1.3,
+            "yMM": 14.2
+          }
+        ],
+        "sources": [
+          "https://www.theodoropoulos.info/attachments/076_fujifilm_motion_picture_film_manual.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "superia200": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "S-200",
+            "widthMM": 4.05,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "FUJI",
+            "widthMM": 3.11,
+            "xMM": 18,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/www/ca/files/2020-04/9cdee030ab7fc76bbcfddbcd38650038/ProfessionalFilmDataGuide.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "superia400": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 39,
+          "part2": 2,
+          "source": "https://asset.fujifilm.com/master/emea/files/2020-10/9a958fdcc6bd1442a06f71e134b811f6/films_superia-xtra400_datasheet_01.pdf"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "S-400",
+            "widthMM": 4.05,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "FUJI",
+            "widthMM": 3.11,
+            "xMM": 18,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "CH23",
+            "widthMM": 3.82,
+            "xMM": 24,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/master/emea/files/2020-10/9a958fdcc6bd1442a06f71e134b811f6/films_superia-xtra400_datasheet_01.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "tmax100": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "KODAK",
+            "widthMM": 5.52,
+            "xMM": 2,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "100TMX",
+            "widthMM": 5.92,
+            "xMM": 8.15,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          }
+        ],
+        "sources": [
+          "https://kodakprofessional.com/photographers/film/black-white/kodak-professional-t-max-100-film/525",
+          "https://filmcolors.org/wp-content/uploads/2025/11/2003KodakProfessionalCatalog_L9.pdf"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 62.8,
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "spaced": true,
+            "text": "KODAK",
+            "widthMM": 7.2,
+            "xMM": 35.8,
+            "yMM": 59.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "100TMX",
+            "widthMM": 7.04,
+            "xMM": 44.6,
+            "yMM": 59.4
+          },
+          {
+            "counts": true,
+            "face": "medium",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "41",
+            "widthMM": 2.45,
+            "xMM": 17.9,
+            "yMM": 59.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 30.3,
+            "yMM": 0.45
+          },
+          {
+            "counts": true,
+            "face": "medium",
+            "heightMM": 1.2,
+            "text": "1",
+            "widthMM": 1.2,
+            "xMM": 33.6,
+            "yMM": 0.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 60.0,
+            "yMM": 0.45
+          }
+        ],
+        "sources": [
+          "https://kodakprofessional.com/photographers/film/black-white/kodak-professional-t-max-100-film/525",
+          "https://filmcolors.org/wp-content/uploads/2025/11/2003KodakProfessionalCatalog_L9.pdf",
+          "https://www.flickr.com/photos/tsiklonaut/51879086964/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "trix400": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "KODAK",
+            "widthMM": 5.52,
+            "xMM": 2,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "400TX",
+            "widthMM": 4.56,
+            "xMM": 8.15,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          }
+        ],
+        "sources": [
+          "https://www.kodakprofessional.com/photographers/film/black-white/kodak-professional-tri-x-films/515",
+          "https://filmcolors.org/wp-content/uploads/2025/11/2003KodakProfessionalCatalog_L9.pdf"
+        ]
+      },
+      {
+        "formatID": "120",
+        "frameMM": 62.8,
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "spaced": true,
+            "text": "KODAK",
+            "widthMM": 7.1,
+            "xMM": 37.0,
+            "yMM": 59.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "400TX",
+            "widthMM": 4.9,
+            "xMM": 45.75,
+            "yMM": 59.4
+          },
+          {
+            "counts": true,
+            "face": "medium",
+            "heightMM": 1.2,
+            "repeatMM": 50.8,
+            "text": "41",
+            "widthMM": 2.45,
+            "xMM": 17.9,
+            "yMM": 59.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 30.3,
+            "yMM": 0.45
+          },
+          {
+            "counts": true,
+            "face": "medium",
+            "heightMM": 1.2,
+            "text": "1",
+            "widthMM": 1.2,
+            "xMM": 33.6,
+            "yMM": 0.4
+          },
+          {
+            "heightMM": 1.1,
+            "text": "►",
+            "widthMM": 2.15,
+            "xMM": 60.0,
+            "yMM": 0.45
+          }
+        ],
+        "sources": [
+          "https://www.kodakprofessional.com/photographers/film/black-white/kodak-professional-tri-x-films/515",
+          "https://filmcolors.org/wp-content/uploads/2025/11/2003KodakProfessionalCatalog_L9.pdf",
+          "https://www.flickr.com/photos/jose-rodriguez/5795017552/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "ultramax400": {
+    "marks": [
+      {
+        "dx": {
+          "part1": 96,
+          "part2": 1,
+          "source": "https://mips.di.unimi.it/photofire/archive/additional_material/IIIA_DX_Codes_for_135-size_film_2009.pdf"
+        },
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "KODAK",
+            "widthMM": 6.63,
+            "xMM": 17.54,
+            "yMM": 33.31
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "GC 400",
+            "widthMM": 5.87,
+            "xMM": 25.39,
+            "yMM": 33.31
+          },
+          {
+            "face": "bold",
+            "heightMM": 1.15,
+            "text": "1",
+            "widthMM": 1.16,
+            "xMM": 9.95,
+            "yMM": 33.31
+          },
+          {
+            "face": "bold",
+            "heightMM": 1.35,
+            "text": "1",
+            "widthMM": 1.32,
+            "xMM": 9.53,
+            "yMM": 0.3
+          },
+          {
+            "face": "bold",
+            "heightMM": 0.88,
+            "text": "1A",
+            "widthMM": 2.2,
+            "xMM": 27.15,
+            "yMM": 0.85
+          },
+          {
+            "heightMM": 0.42,
+            "text": "→",
+            "widthMM": 3.75,
+            "xMM": 25.5,
+            "yMM": 0.2
+          }
+        ],
+        "sources": [
+          "https://www.35mmc.com/11/07/2023/fujifilm-400-made-in-the-usa-vs-kodak-ultramax-400-the-same-or-different/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "velvia50": {
+    "marks": [
+      {
+        "density": [
+          0.0,
+          0.42,
+          2.4
+        ],
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 1.15,
+            "text": "FUJI RVP50",
+            "widthMM": 8.45,
+            "xMM": 12,
+            "yMM": 33.3
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9.36,
+            "yMM": 0.35
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.05,
+            "text": "1A",
+            "widthMM": 1.52,
+            "xMM": 28,
+            "yMM": 0.4
+          },
+          {
+            "face": "medium",
+            "heightMM": 1.4,
+            "text": "1",
+            "widthMM": 0.84,
+            "xMM": 9,
+            "yMM": 33.15
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/master/emea/files/2020-10/a71dda63e2662f012b3b74110794918a/films_velvia-50_datasheet_01.pdf"
+        ]
+      },
+      {
+        "density": [
+          0.0,
+          0.42,
+          2.4
+        ],
+        "formatID": "120",
+        "frameMM": 40.64,
+        "marks": [
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "repeatMM": 81.28,
+            "text": "FUJI",
+            "widthMM": 3.66,
+            "xMM": 52.29,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "RVP50",
+            "widthMM": 4.81,
+            "xMM": 26.95,
+            "yMM": 59.3
+          },
+          {
+            "counts": true,
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "1",
+            "widthMM": 1.0,
+            "xMM": 19.54,
+            "yMM": 59.3
+          },
+          {
+            "face": "dots",
+            "heightMM": 1.3,
+            "text": "◄",
+            "widthMM": 2.3,
+            "xMM": 22,
+            "yMM": 59.3
+          }
+        ],
+        "sources": [
+          "https://asset.fujifilm.com/master/emea/files/2020-10/a71dda63e2662f012b3b74110794918a/films_velvia-50_datasheet_01.pdf",
+          "https://www.flickr.com/photos/jimmyklane/32039487502/"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "verita200d": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 0.75,
+            "text": "5206",
+            "widthMM": 2.22,
+            "xMM": 17,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/pdfs/motion/KODAK-VERITA-200D-5206-7206-technical-information.pdf"
+        ]
+      },
+      {
+        "formatID": "super35",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "5206",
+            "widthMM": 2.24,
+            "xMM": 1,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/pdfs/motion/KODAK-VERITA-200D-5206-7206-technical-information.pdf"
+        ]
+      },
+      {
+        "formatID": "16mm",
+        "marks": [
+          {
+            "heightMM": 0.8,
+            "text": "ET",
+            "widthMM": 1.32,
+            "xMM": 1.3,
+            "yMM": 14.2
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/pdfs/motion/KODAK-VERITA-200D-5206-7206-technical-information.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "vision250d": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 0.75,
+            "text": "EASTMAN",
+            "widthMM": 4.68,
+            "xMM": 1,
+            "yMM": 0.55
+          },
+          {
+            "face": "medium",
+            "heightMM": 0.75,
+            "text": "5207",
+            "widthMM": 2.21,
+            "xMM": 17,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/products-brochures/Film/post-production-35mm-keykode-diagram.pdf"
+        ]
+      },
+      {
+        "formatID": "super35",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "5207",
+            "widthMM": 2.25,
+            "xMM": 1,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/products-brochures/Film/post-production-35mm-keykode-diagram.pdf"
+        ]
+      },
+      {
+        "formatID": "16mm",
+        "marks": [
+          {
+            "heightMM": 0.8,
+            "text": "EN",
+            "widthMM": 1.37,
+            "xMM": 1.3,
+            "yMM": 14.2
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/products-brochures/Film/post-production-16mm-keykode-diagram.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  },
+  "vision500t": {
+    "marks": [
+      {
+        "formatID": "35mm",
+        "marks": [
+          {
+            "face": "medium",
+            "heightMM": 0.75,
+            "text": "EASTMAN",
+            "widthMM": 4.68,
+            "xMM": 1,
+            "yMM": 0.55
+          },
+          {
+            "face": "medium",
+            "heightMM": 0.75,
+            "text": "5219",
+            "widthMM": 2.22,
+            "xMM": 17,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/products-brochures/Film/post-production-35mm-keykode-diagram.pdf"
+        ]
+      },
+      {
+        "formatID": "super35",
+        "marks": [
+          {
+            "heightMM": 0.75,
+            "text": "5219",
+            "widthMM": 2.23,
+            "xMM": 1,
+            "yMM": 0.55
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/products-brochures/Film/post-production-35mm-keykode-diagram.pdf"
+        ]
+      },
+      {
+        "formatID": "16mm",
+        "marks": [
+          {
+            "heightMM": 0.8,
+            "text": "EJ",
+            "widthMM": 1.1,
+            "xMM": 1.3,
+            "yMM": 14.2
+          }
+        ],
+        "sources": [
+          "https://www.kodak.com/content/products-brochures/Film/post-production-16mm-keykode-diagram.pdf"
+        ]
+      }
+    ],
+    "notch": null
+  }
+}
